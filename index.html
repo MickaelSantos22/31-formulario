@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrelas do Amanhã</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <main>
+        <section class="left-section">
+
+            <a class="back-link">
+                <img src="assets/arrow-left-02.svg" alt="">
+                <span>Voltar</span>
+            </a>
+
+            <header>
+                <h1>Formulário de matrícula</h1>
+                <p>Preencha os dados abaixo para matricular seu filho na escola de <br>educação infantil Estrelas do
+                    Amanhã.
+                </p>
+            </header>
+
+            <form method="post" enctype="multipart/form-data" action="#">
+                <h3>Informações da criança</h3>
+
+                <div class="input-box">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" name="name" placeholder="Qual o nome da criança" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="birth">Data de Nascimento</label>
+
+                    <div class="date-input">
+                        <input type="date" id="birth" name="date" required>
+
+
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label for="gender">Sexo</label>
+                    <select name="gender" id="gender">
+                        <option value="female">Feminino</option>
+                        <option value="male">Masculino</option>
+                        <option value="na">Prefiro não responder</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label for="medical-info">Informações médicas</label>
+                    <textarea name="medical-info" id="medical-info" cols="30" rows="3"
+                        placeholder="A criança possui alguma condição especial?">
+                </textarea>
+                </div>
+
+                <div class="input-box">
+                    <label for="birth-file">Certidão de Nascimento
+                        <div class="dropzone">
+
+                    </label>
+                    <input type="file" id="birth-file" name="birth-file">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M34.9552 18.0221C34.97 18.022 34.985 18.022 35 18.022C39.9706 18.022 44 22.0588 44 27.0386C44 31.6796 40.5 35.5016 36 36M34.9552 18.0221C34.9848 17.6921 35 17.3579 35 17.0202C35 10.9339 30.0752 6 24 6C18.2465 6 13.5247 10.4253 13.0408 16.0638M34.9552 18.0221C34.7506 20.2952 33.8572 22.3692 32.4856 24.033M20.001 18.022C18.3295 16.7639 16.2516 16.0183 14 16.0183C13.6765 16.0183 13.3565 16.0337 13.0408 16.0638C7.96796 16.5475 4 20.8278 4 26.0366C4 30.8834 7.43552 34.9264 12 35.8546"
+                            stroke="#D6D3D1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M24 26V42M24 26C22.5996 26 19.9831 29.9886 19 31M24 26C25.4004 26 28.017 29.9886 29 31"
+                            stroke="#D6D3D1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+
+                    <p>
+                        Clique aqui para <br>
+                        selecionar os arquivos
+                    </p>
+                </div>
+                </div>
+
+                <h3>Endereço Residencial</h3>
+
+                <div class="input-box">
+                    <label for="cep">CEP</label>
+                    <input type="text" id="cep" name="cep" placeholder="Digite seu CEP" required>
+                </div>
+
+                <div class="input-box-flex">
+
+                    <div class="input-box">
+                        <label for="street">Rua</label>
+                        <input type="text" id="street" name="street" placeholder="Nome da rua" required>
+                    </div>
+
+                    <div class="input-box number">
+                        <label for="number">Número</label>
+                        <input type="text" id="number" name="number">
+                    </div>
+
+                </div>
+
+                <div class="input-box-flex">
+
+                    <div class="input-box">
+                        <label for="city">Cidade</label>
+                        <input type="text" id="city" name="city" placeholder="Nome da cidade" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label for="state">Estado</label>
+                        <input type="text" id="state" name="state">
+                    </div>
+
+                </div>
+            </form>
+
+            <h3>Informações do responsável</h3>
+
+            <div class="input-box">
+                <label for="name-resp">Nome do responsável</label>
+                <input type="text" id="name-resp" name="name-resp" placeholder="Digite aqui o nome do responsável">
+                <small>Principal responsável legal e contato de emergência</small>
+            </div>
+
+            <div class="input-box">
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(xx) x xxxx-xxxx">
+            </div>
+
+            <div class="input-box email">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="papailegal123@hotmail.com" required>
+                <div class="error">
+                    <img src="assets/alert-circle.svg" alt="ìcone de alerta vermelho">
+                    <span>Insira um e-mail válido</span>
+                </div>
+            </div>
+
+            <h3>Opções de matrícula</h3>
+
+            <div class="input-box">
+                <label>Selecione o turno de estudo</label>
+                <input type="radio">
+            </div>
+        </section>
+
+        <aside class="info-section">
+
+            <header>
+                <img src="assets/logo.svg" alt="">
+                <h2>Porque cada momento <br>
+                    de <span>aprendizado</span> conta</h2>
+                <p>Inscreva seu filho em nossa escola e veja-o florescer em um <br>
+                    ambiente acolhedor, seguro e estimulante.
+                </p>
+            </header>
+
+            <img src="assets/Illustration.svg" alt="">
+        </aside>
+    </main>
+</body>
+
+</html>
