@@ -221,3 +221,80 @@ input small {
 .error span {
     color: var(--semantc-error);
 }
+
+.radio-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.radio-card {
+    position: relative;
+    height: 116px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--stroke-default);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+}
+
+/* Esconde o radio padrão do navegador */
+.radio-card input {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Bolinha no canto superior esquerdo */
+.radio-check {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--stroke-default);
+    border-radius: 50%;
+}
+
+/* Quando estiver selecionado */
+.radio-card:has(input:checked) {
+    border: 2px solid var(--brand-color);
+}
+
+/* Bolinha selecionada */
+.radio-card:has(input:checked) .radio-check {
+    background: var(--brand-color);
+    border-color: var(--brand-color);
+}
+
+/* Criamos o ✓ usando CSS */
+.radio-card:has(input:checked) .radio-check::after {
+    content: "✓";
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100%;
+
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.radio-card img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+
+    margin-bottom: 8px;
+}
+
+.radio-title {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-primary);
+}
